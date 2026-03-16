@@ -110,76 +110,113 @@
         </p>
       </div>
 
-      <div class="component-grid">
-        <div class="component-card"><span>01</span><h3>Microcontrollers</h3></div>
-        <div class="component-card"><span>02</span><h3>Memory Chips</h3></div>
-        <div class="component-card"><span>03</span><h3>Resistors</h3></div>
-        <div class="component-card"><span>04</span><h3>Capacitors</h3></div>
-        <div class="component-card"><span>05</span><h3>Connectors</h3></div>
-        <div class="component-card"><span>06</span><h3>Processors</h3></div>
-      </div>
+<div class="component-grid">
+
+  <div class="component-card">
+    <img src="assets/images/linecard/microcontroller.png" class="card-bg">
+    <h3>Microcontrollers</h3>
+  </div>
+
+  <div class="component-card">
+    <img src="assets/images/linecard/memorychip.png" class="card-bg">
+    <h3>Memory Chips</h3>
+  </div>
+
+  <div class="component-card">
+    <img src="assets/images/linecard/resistor.png" class="card-bg">
+    <h3>Resistors</h3>
+  </div>
+
+  <div class="component-card">
+    <img src="assets/images/linecard/capacitor.png" class="card-bg">
+    <h3>Capacitors</h3>
+  </div>
+
+  <div class="component-card">
+    <img src="assets/images/linecard/connector.png" class="card-bg">
+    <h3>Connectors</h3>
+  </div>
+
+  <div class="component-card">
+    <img src="assets/images/linecard/processor.png" class="card-bg">
+    <h3>Processors</h3>
+  </div>
+
+</div>
 
       <div class="section-link-wrap">
-        <a href="linecard.html" class="text-link">Explore the complete component portfolio</a>
+        <a href="linecard.html" class="text-link">Explore our Line Card</a>
       </div>
     </div>
   </section>
 
-  <!-- GLOBAL SUPPLY -->
-  <section class="global section">
-    <div class="container">
-      <div class="global-grid">
-        <div class="global-visual">
-          <div class="map-card">
-            <div class="map-glow"></div>
-            <div class="map-dots dot-1"></div>
-            <div class="map-dots dot-2"></div>
-            <div class="map-dots dot-3"></div>
-            <div class="map-dots dot-4"></div>
-            <div class="map-dots dot-5"></div>
-            <div class="map-line line-1"></div>
-            <div class="map-line line-2"></div>
-            <div class="map-line line-3"></div>
-          </div>
+<!-- GLOBAL SUPPLY -->
+<section class="global section">
+  <div class="container">
+    <div class="global-grid">
+      <div class="global-visual">
+        <div class="map-card">
+          <img src="./assets/images/linecard/world-map-dark.svg" alt="" class="world-map-svg">
+          <div class="map-glow"></div>
+          <svg class="map-routes" viewBox="0 0 560 420" preserveAspectRatio="none" aria-hidden="true">
+            <!-- Singapore -> USA -->
+            <path d="M 441 207 Q 320 182 133 141" class="route-main"></path>
+            <!-- Singapore -> Europe -->
+            <path d="M 441 207 Q 385 170 300 112" class="route-main"></path>
+            <!-- Singapore -> China -->
+            <path d="M 441 207 Q 447 172 442 128" class="route-main"></path>
+            <!-- Singapore -> Hong Kong -->
+            <path d="M 441 207 Q 452 182 458 156" class="route-local"></path>
+            <!-- Singapore -> Vietnam -->
+            <path d="M 441 207 Q 434 191 448 174" class="route-local"></path>
+          </svg>
+          <div class="map-dots dot-usa"></div>
+          <div class="map-dots dot-europe"></div>
+          <div class="map-dots dot-china"></div>
+          <div class="map-dots dot-hk"></div>
+          <div class="map-dots dot-vietnam"></div>
+          <div class="map-dots dot-singapore hub-dot"></div>
+          <div class="map-label singapore-label">Singapore HQ</div>
         </div>
-
-        <div class="global-content">
-          <p class="section-label">Global Supply Network</p>
-          <h2>Delivering Technology Across Continents</h2>
-          <p>
-            Our global logistics network enables us to supply electronic components worldwide
-            with speed, reliability, and shipment visibility.
-          </p>
-
-          <div class="global-lists">
-            <div>
-              <h4>Regions Served</h4>
-              <ul>
-                <li>Europe</li>
-                <li>United States</li>
-                <li>Hong Kong</li>
-                <li>China</li>
-                <li>Vietnam</li>
-                <li>Other international markets</li>
-              </ul>
+      </div>
+      
+      <!-- SAME LEVEL as global-visual - THIS WAS THE PROBLEM -->
+      <div class="global-content">
+        <p class="section-label">Global Supply Network</p>
+        <h2>Delivering Technology Across Continents</h2>
+        <p>
+          Our global logistics network enables us to supply electronic components worldwide
+          with speed, reliability, and shipment visibility.
+        </p>
+        <div class="global-lists">
+          <div>
+            <h4>Regions Served</h4>
+            <ul>
+              <li>Europe</li>
+              <li>United States</li>
+              <li>Hong Kong</li>
+              <li>China</li>
+              <li>Vietnam</li>
+              <li>Other international markets</li>
+            </ul>
+          </div>
+          <div>
+            <h4>Logistics Partners</h4>
+            <div class="partner-chips">
+              <span>FedEx</span>
+              <span>UPS</span>
+              <span>DHL</span>
             </div>
-
-            <div>
-              <h4>Logistics Partners</h4>
-              <div class="partner-chips">
-                <span>FedEx</span>
-                <span>UPS</span>
-                <span>DHL</span>
-              </div>
-              <p class="small-note">
-                Shipments are managed through trusted partners for secure and dependable delivery.
-              </p>
-            </div>
+            <p class="small-note">
+              Shipments are managed through trusted partners for secure and dependable delivery.
+            </p>
           </div>
         </div>
       </div>
     </div>
-  </section>
+  </div>
+</section>
+
 
   <!-- PERFORMANCE -->
   <section class="performance section section-dark">
